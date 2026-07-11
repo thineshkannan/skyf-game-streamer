@@ -1,0 +1,20 @@
+name: skyf_game_streamer
+description: A Flutter app to stream background mobile gameplay directly to YouTube Live.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.3.1
+  flutter_webrtc: ^0.12.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
